@@ -1,1 +1,1 @@
-Welcome to the jkvdb wiki!
+Welcome to the Haselnuss Key Value Database wiki!
